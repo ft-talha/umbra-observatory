@@ -1,0 +1,17 @@
+node_modules
+dist
+public
+*.sqlite*
+.env
+.git
+coverage
+*.log
+
+exports/
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+public/assets/
+*.bak
